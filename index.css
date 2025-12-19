@@ -1,0 +1,1129 @@
+*{
+    margin:0 ;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "poppins"sans-serif; 
+}
+.navbar-container{
+    height:90px;
+    width: 100%;
+    background-color:#F195B2;
+    position: relative;
+}
+nav{
+    height: 80px;
+    width: 80%;
+    background-color:white;
+    border-radius: 50px;
+    position: absolute;
+    top:50px;
+    left:140px;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px;
+}
+.nav-list{
+    font-size: 17px;
+    color:#2e2e2e;
+    font-family: sans-serif;
+}
+.list{
+    list-style: none;
+}
+.navbar ul{
+     display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+.toggle{
+    display: none;
+    color:#F195B2;
+    font-size: 25px;
+    cursor:pointer;
+}
+a{
+    text-decoration: none;
+    padding:15px;
+}
+a:hover{
+    color:#F195B2
+}
+h1{
+    color: #F195B2;
+    line-height: 1.5; 
+    font-size: 50px;    
+}
+h1 span{
+    color: #17a2b8;
+    font-size: 60px;
+}
+main{
+    background-image:url('https://img.freepik.com/premium-photo/different-flavored-ice-cream-cones-mix_961875-400007.jpg?w=1060');
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:100vh;
+    width: 100%;
+    position: relative;
+    z-index: -1;
+}
+.hero-section{
+    animation: hero-section 2s ease-in-out ;
+    }
+@keyframes hero-section {
+    0%{
+        opacity: 0;
+        transform: translateX(-50%);
+    }
+}
+.hero-section h2{
+    color:white;
+    position: absolute;
+    top:150px;
+    left: 440px;
+    font-size: 30px;
+}
+.hero-section h1{
+    color:white;
+    position: absolute;
+    top:200px;
+    left: 120px;
+}
+.click{
+    height:50px;
+    width:150px;
+    border-radius: 20px;
+    position: absolute;
+    top:300px;
+    left: 550px;
+    background-color:#F195B2 ;
+    border: 1px solid #F195B2;
+    color:white;
+    font-size: 17px;
+}
+button{
+     cursor: pointer;  
+}
+.ice-cream-container{
+    height:700px;
+    padding-top:50px ;
+    background-color: aliceblue;
+}
+.ice-cream{
+    height:600px;
+    width:80%;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+.ice-cream h3{
+    font-size: 22px;
+}
+.section2 img{
+    height:450px ;
+    width:300px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+img:hover{
+  transform:scale(1.1);
+  cursor:pointer;
+}
+.section1{
+  height:500px;
+  line-height: 30px;
+  padding-right: 25px;
+}
+.section3{
+  height:500px;
+  line-height: 30px;
+  padding-left: 25px;
+}
+.ice-cream-container h1{
+    text-align: center;
+   color:#2e2e2e;
+}
+.btn{
+    height:30px;
+    width:100px;
+    border-radius: 20px;
+    border: 1px solid;
+    background-color:#62C3E7;
+    color: white;
+}
+.btn:hover{
+   background-color:#17a2b8;
+}
+footer{
+    height:450px;
+    text-align: center;
+}
+.footer-container{
+    color:#2e2e2e;
+}
+ .icon i{
+    color: #62C3E7;
+  font-size:19px;
+  height:35px;
+  width: 35px;
+  border-radius:50%;
+  border: 1px solid  #62C3E7;
+   padding-top:5px;
+  padding-left: 8px;
+  padding-right: 15px;
+  margin:10px; 
+
+}
+ i:hover{
+    background-color: #62C3E7;
+    color:#2e2e2e;
+}
+.foot{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+}
+.time{
+    text-align: end;
+    padding: 30px;
+}
+p span{
+    color:#F195B2;
+}
+/* About */
+.about-container{
+  background: url('https://cdn.britannica.com/50/80550-050-5D392AC7/Scoops-kinds-ice-cream.jpg');
+  background-repeat: no-repeat;
+  background-size:cover;
+  height:80vh;
+  width: 100%;
+  position:relative;
+  z-index: -1;
+  animation: about 2s ease-in-out;
+}
+@keyframes about{
+     0%{
+        opacity: 0;
+        transform: translateX(-50%);}
+ }
+.about-container h1{
+    color:white;
+    position: absolute;
+    top:90px;
+    left: 520px;
+    font-size: 60px;
+    font-family:cursive;
+}
+.about-container p{
+    color:white;
+    position: absolute;
+    top:180px;
+    left: 540px;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: cursive;
+}
+.us{
+    display:flex;
+    
+}
+.about-us{
+    text-align: center;
+    background-color: aliceblue;
+    padding:40px;
+}
+.about-us img{
+    height: 500px;
+    width: 400px;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.about{
+    height:400px;
+    margin: auto;
+    line-height: 35px;
+    text-align: justify;
+    padding:25px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.about p span{
+    line-height: 15px;
+    font-size: xx-large;
+}
+.visit{
+    height:30px;
+    width:100px;
+    border-radius: 20px;
+    border: 1px solid;
+    background-color:#62C3E7;
+    color: white;
+}
+.visit:hover{
+    background-color:#17a2b8;
+}
+.box{
+    height: 300px;
+    width:200px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    text-align: center;
+    margin:20px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+}
+.box img{
+    height: 160px;
+    width:160px;
+    border-radius: 50%;
+    border:#e83e8c 2px solid;
+}
+.about-chefs{
+    display: flex;
+    background-color: aliceblue;
+    height: 80vh;
+    position: relative;
+    align-items: center;
+    }
+.about-chefs i{
+    color: #62C3E7;
+  font-size:19px;
+  height:35px;
+  width: 35px;
+  border-radius:50%;
+  border: 1px solid  #62C3E7;
+  padding-top:5px;
+  padding-left: 5px;
+  padding-right: 15px; 
+}
+.about-chefs i:hover{
+    color: #2e2e2e;
+}
+.about-chefs h1{
+    color:#2e2e2e;
+    font-size: 30px;
+    padding-left: 50px;
+    padding-right:50px;
+}
+/* poduct */
+.product-image{
+    background-image: url('https://www.cncicecream.com/products/gelato/files/small-3021.jpg');
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:80vh;
+    width: 100%;
+    position:relative;
+    z-index: -1;
+}
+.product-image h1{
+    color:white;
+    position: absolute;
+    top:90px;
+    left: 520px;
+    font-size: 60px;
+    font-family:cursive;
+}
+.products{
+    background-color:whitesmoke;
+    position:relative;
+    height:140vh;
+}
+.product-container{
+    display:grid;
+    gap:50px;
+    grid-template-columns:repeat(4,1fr);
+    margin-left:100px;
+    position: absolute;
+    top:100px;
+    left:30px;
+}
+.products h1{
+    color:#2e2e2e;
+    font-size: 30px;
+    position: absolute;
+    left: 280px;
+    top:15px;
+}
+.card{
+    height: 250px;
+    width:200px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.card:hover{
+    background-color: #62C3E7;
+    color: #fff;
+}
+.card .order:hover{
+    background-color: #F195B2;
+}
+.btn1{
+    height:50px;
+    width:150px;
+    border-radius: 20px;
+    border: 1px solid;
+    background-color:#F195B2;
+    color: white;
+    position: absolute;
+    bottom:35px;
+    left:550px;
+}
+.btn1:hover{
+    background-color:#e83e8c;
+}
+.card img{
+    height:120px;
+   width:120px;
+   border-radius: 50%;
+   border:10px solid#F195B2;
+   animation: product 2s alternate linear;
+}
+
+@keyframes product {
+      0%{opacity:1;
+        transform:rotatez(360deg);}
+   100%{opacity:1;
+        transform:rotatez(180deg);}
+
+}
+.product-container .card{
+    text-align: center;
+}
+.price{
+    height:30px;
+    width:50px;
+    background-color: #F195B2;
+    text-align: center;
+    margin: auto;
+    color: #fff;
+    font-size: 19px;
+}
+.card p{
+    font-size: 20px;
+}
+.order{
+    height:40px;
+    width:100px;
+    border-radius: 20px;
+    border: 1px solid;
+    background-color:#17a2b8;
+    color: white;
+    margin:7px;
+}
+.order:hover{
+    background-color: #62C3E7;
+}
+/* service */
+.service-container{
+    background-image: url('https://img.freepik.com/premium-photo/free-photo-ice-cream_643934-3225.jpg');
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:80vh;
+    width: 100%;
+    position:relative;
+    z-index: -1;
+}
+.service-container h1{
+    color:aliceblue;
+    position: absolute;
+    top:100px;
+    left: 520px;
+    font-size: 60px;
+    font-family:cursive;
+} 
+.service-container{
+    height: 100vh;
+}
+.review{
+    height: 300px;
+    width:250px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin: auto;
+}
+.review a{
+    padding-bottom: 10px;
+}
+.review img{
+    height:80px;
+    width:80px;
+    border-radius: 50%;
+    border:2px solid #62C3E7 ;
+}
+.review-container{
+    display:flex;
+    margin-top: 70px;
+    position: absolute;
+    top:100px;
+    left:30px;
+}
+.service{
+    height: 100vh;
+    position: relative;
+    background-color: #f8f7f7;
+}
+.service h1{
+    color:#2e2e2e;
+    font-size: 30px;
+    position: absolute;
+    top:50px;
+    left:400px;
+}
+.box1{
+    margin-left:120px;
+    text-align: center;
+    padding: 15px;
+    animation:box1 3s infinite;
+}
+@keyframes box1 {
+    0%{opacity:1;
+        transform:rotatez(-5deg);}
+   50%{opacity:1;
+        transform:rotatez(30deg);}
+   100%{opacity:1;
+        transform:rotatez(0deg);}
+}
+/* gallery */
+.gallery-container{
+    background-image:url('https://img.freepik.com/premium-photo/ice-cream-background_926199-1961098.jpg');
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:80vh;
+    width: 100%;
+    position:relative;
+    z-index: -1;
+}
+.gallery-container h1{
+    color:white;
+    position: absolute;
+    top:90px;
+    left: 520px;
+    font-size: 60px;
+    font-family:cursive;
+}
+.gallery-content{
+    height:150vh;
+    background-color:rgb(241, 149, 178,0.1);
+    position:relative;
+}
+.gallery{
+    display:grid;
+    gap:0;
+    grid-template-columns: repeat(3,1fr);
+    position: absolute;
+    top:250px;
+}
+.gallery-content h1{
+    font-size: 30px;
+    position: absolute;
+    top:50px;
+    left:350px;
+    animation:heading 3s ease-in-out;
+}
+@keyframes heading {
+     0%{opacity: 0;
+    transform: translatex(-100%);
+    }
+}
+.gallery img{
+    height:300px;
+    width:400px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-left: 50px;
+}
+li button{
+    height:30px;
+    width:100px;
+    border-radius: 20px;
+    border:1px solid#F195B2;
+    margin: 7px;
+    color: #2e2e2e;
+    text-decoration: none;
+    background-color: #f8f7f7;
+}
+li button:hover{
+    background-color:rgb(241, 149, 178,0.1);
+    color:#2e2e2e;
+}
+.link{
+    display: flex;
+    list-style: none;
+    position: absolute;
+    top:170px;
+    left:380px;
+   animation:list 3s ease-in-out;
+}
+@keyframes list {
+     0%{opacity: 0;
+    transform: translatex(-100%);
+    }
+}
+.card1{
+    height:250px;
+    width:350px;
+}
+/* media-query */
+@media (max-width:400px) {
+    .nav-list{
+    padding:5px;
+    top:30px;
+    font-size:small;
+  }
+  .hero-section h1{
+    position: absolute;
+    top:150px;
+    left:10px;
+    font-size: 35px;
+}
+.hero-section h2{
+    top:100px;
+    left:10px;
+    font-size: 25px;
+}
+.click{
+    position: absolute;
+    top:340px;
+    left:220px;
+}
+}
+@media screen and (max-width: 575.98px){
+     nav{
+    width: 100%;
+     height:95px;
+    position:absolute;
+    left:0;
+  }
+  .nav-list{
+    display: inline-block;
+    position: relative;
+    top:30px;
+    color:#17a2b8;
+
+  }
+  .navbar-container .navbar-brand{
+    position:absolute;
+    top:-35px;
+    left:50;
+  }
+  /* .toggle{
+    position: absolute;
+    right:30px;
+    display: inline;
+  } */
+   .hero-section h1{
+    position: absolute;
+    top:150px;
+    left:100px;
+    font-size: 35px;
+}
+.hero-section h2{
+    position: absolute;
+    top:100px;
+    left:110px;
+    font-size: 25px;
+}
+.click{
+    position: absolute;
+    top:280px;
+    left:220px;
+}
+.ice-cream{
+    display: block;
+}
+.ice-cream-container{
+    height:900px;
+}
+.section1{
+  height:200px;
+  line-height:20px;
+  font-size: 15px;
+  padding-right: 15px;
+}
+.section2 img{
+    height:200px ;
+    width:250px;
+    margin:-5px 100px  20px ;
+}
+.section3{
+  height:200px;
+  line-height: 20px;
+  padding-left: 15px;
+}
+.about-container h1{
+    top:90px;
+    left: 180px;
+}
+.about-container p{
+    top:180px;
+    left: 190px;
+}
+.us{
+    height: 700px;
+    display:block;   
+}
+.about-us img{
+    height: 300px;
+    width: 300px
+}
+.about{
+    height:300px;
+    line-height: 25px;
+}
+.about-chefs{
+    display: block;
+     height: 1150px;
+     text-align: center;
+     padding: 50px;
+}
+.box{
+    margin-left:150px;
+}
+.product-image h1{
+    top:90px;
+    left: 200px;
+}
+.products{
+    height:480vh;
+}
+.product-container{
+    margin-top: 30px;
+    grid-template-columns: repeat(1,1fr);
+    margin-left: 150px;
+}
+.products h1{
+    left: 20px;
+    top:15px;
+}
+.btn1{
+    position: absolute;
+    bottom:35px;
+    left:200px;
+}
+.service-container h1{
+    top:100px;
+    left: 200px;
+}
+.service h1{
+    top:80px;
+    left:100px;
+}
+.service{
+    height: 230vh;
+}
+.review-container{
+    display: block;
+}
+.review{
+    margin-top: 50px;
+}
+.gallery-container h1{
+    top:90px;
+    left: 200px;
+}
+.gallery-content{
+    height:350vh;
+}
+.gallery{
+    grid-template-columns: repeat(1,1fr);
+    margin-left: 30px;
+}
+.gallery-content h1{
+    top:50px;
+    left:10px;
+}
+.link{
+    top:170px;
+    left:50px;
+}
+}
+@media (min-width: 576px) and (max-width: 767.98px) {
+  nav{
+    width: 100%;
+     height:95px;
+    position:absolute;
+    left:0;
+  }
+  .nav-list{
+    display: inline-block;
+    position: relative;
+    top:30px;
+    color:#17a2b8;
+
+  }
+  .navbar-container .navbar-brand{
+    position:absolute;
+    top:-35px;
+    left:50;
+  }
+  /* .toggle{
+    position: absolute;
+    right:30px;
+    display: inline;
+  } */
+   .hero-section h1{
+    position: absolute;
+    top:150px;
+    left:100px;
+    font-size: 35px;
+}
+.hero-section h2{
+    position: absolute;
+    top:100px;
+    left:110px;
+    font-size: 25px;
+}
+.click{
+    position: absolute;
+    top:280px;
+    left:220px;
+}
+.ice-cream{
+    display: block;
+}
+.ice-cream-container{
+    height:900px;
+}
+.section1{
+  height:200px;
+  line-height:20px;
+  font-size: 15px;
+  padding-right: 15px;
+}
+.section2 img{
+    height:200px ;
+    width:250px;
+    margin:-5px 100px  20px ;
+}
+.section3{
+  height:200px;
+  line-height: 20px;
+  padding-left: 15px;
+}
+.about-container h1{
+    top:90px;
+    left: 180px;
+}
+.about-container p{
+    top:180px;
+    left: 190px;
+}
+.us{
+    height: 700px;
+    display:block;   
+}
+.about-us img{
+    height: 300px;
+    width: 300px
+}
+.about{
+    height:300px;
+    line-height: 25px;
+}
+.about-chefs{
+    display: block;
+     height: 1150px;
+     text-align: center;
+     padding: 50px;
+}
+.box{
+    margin-left:150px;
+}
+.product-image h1{
+    top:90px;
+    left: 200px;
+}
+.products{
+    height:480vh;
+}
+.product-container{
+    margin-top: 30px;
+    grid-template-columns: repeat(1,1fr);
+    margin-left: 150px;
+}
+.products h1{
+    left: 20px;
+    top:15px;
+}
+.btn1{
+    position: absolute;
+    bottom:35px;
+    left:200px;
+}
+.service-container h1{
+    top:100px;
+    left: 200px;
+}
+.service h1{
+    top:80px;
+    left:100px;
+}
+.service{
+    height: 230vh;
+}
+.review-container{
+    display: block;
+}
+.review{
+    margin-top: 50px;
+}
+.gallery-container h1{
+    top:90px;
+    left: 200px;
+}
+.gallery-content{
+    height:350vh;
+}
+.gallery{
+    grid-template-columns: repeat(1,1fr);
+    margin-left: 30px;
+}
+.gallery-content h1{
+    top:50px;
+    left:10px;
+}
+.link{
+    top:170px;
+    left:50px;
+}
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+.navbar-container{
+    position: relative;
+}
+.navlist{
+    display: inline-block;
+}
+.hero-section h1{
+    position: absolute;
+    top:20px;
+}
+.hero-section h2{
+    top:200px;
+    left: 200px;
+}
+.click{
+    position: absolute;
+    top:350px;
+    left:20px;
+}
+.about-container h1{
+    position: absolute;
+    top:100px;
+    left:430px;
+}
+.about{
+    line-height: 25px;
+}
+.about-container p{
+     position: absolute;
+    top:180px;
+    left: 450px;
+}
+.about-chefs{
+    height: 60vh;
+}
+.product-image h1{
+     position: absolute;
+    top:90px;
+    left: 420px;
+}
+.products{
+    height: 250vh;
+}
+.products h1{
+    position: absolute;
+    left: 150px;
+    top:25px;
+}
+.product-container{
+    grid-template-columns: repeat(2,1fr);
+    left:180px;
+}
+.btn1{
+    position: absolute;
+    bottom:20px;
+    left:430px;
+}
+.service-container h1{
+    position: absolute;
+    top:100px;
+    left:420px;
+}
+.review-container{
+   position: absolute;
+   top:140px;
+}
+.service{
+    height:100vh;
+}
+.service h1{
+   position: absolute;
+    top:50px;
+    left:300px;
+}
+.box1{
+    margin-left: 50px;
+}
+.gallery-container h1{
+    position: absolute;
+    top:90px;
+    left: 420px;
+}
+.gallery-content{
+    height:200vh;
+}
+.gallery{
+    position: absolute;
+    left:70px;
+    grid-template-columns: repeat(2,1fr);
+}
+.gallery-content h1{
+    position: absolute;
+    top:50px;
+    left:230px;
+}
+ul{
+    position: absolute;
+    top:170px;
+    left:250px;
+}
+
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+.navbar-container{
+    position: relative;
+}
+.navlist{
+    display: block;
+}
+.hero-section h1{
+    top:250px;
+    left:200px;
+    font-size: 40px;
+}
+.hero-section h2{
+    top:200px;
+    left: 220px;
+}
+.click{
+    position: absolute;
+    top:350px;
+    left:420px;
+}
+.about-container h1{
+    position: absolute;
+    top:100px;
+    left:430px;
+}
+.about{
+    line-height: 25px;
+}
+.about-container p{
+     position: absolute;
+    top:180px;
+    left: 450px;
+}
+.about-chefs{
+    height: 60vh;
+}
+.product-image h1{
+     position: absolute;
+    top:90px;
+    left: 420px;
+}
+.products{
+    height: 250vh;
+}
+.products h1{
+    position: absolute;
+    left: 150px;
+    top:25px;
+}
+.product-container{
+    grid-template-columns: repeat(2,1fr);
+    left:180px;
+}
+.btn1{
+    position: absolute;
+    bottom:20px;
+    left:430px;
+}
+.service-container h1{
+    position: absolute;
+    top:100px;
+    left:420px;
+}
+.review-container{
+   position: absolute;
+   top:140px;
+}
+.service{
+    height:100vh;
+}
+.service h1{
+   position: absolute;
+    top:50px;
+    left:300px;
+}
+.box1{
+    margin-left: 50px;
+}
+.gallery-container h1{
+    position: absolute;
+    top:90px;
+    left: 420px;
+}
+.gallery-content{
+    height:200vh;
+}
+.gallery{
+    position: absolute;
+    left:70px;
+    grid-template-columns: repeat(2,1fr);
+}
+.gallery-content h1{
+    position: absolute;
+    top:50px;
+    left:230px;
+}
+ul{
+    position: absolute;
+    top:170px;
+    left:250px;
+}
+}
+@media (min-width: 1400px) {
+    .about{
+        line-height:50px;
+    }
+    .product-image h1{
+        position: absolute;
+        top:90px;
+        left: 580px;
+    }
+    .products{
+          position:relative;
+          height:100vh;
+    }
+    .product-container{
+        position: absolute;
+        left:100px;
+    }
+    .btn1{
+         position: absolute;
+        bottom:20px;
+        left:600px;
+    }
+    .gallery{
+    position: absolute;
+    top:250px;
+    left:70px;
+}  
+    .gallery-content{
+    height:120vh;
+    }
+}
